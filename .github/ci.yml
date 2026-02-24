@@ -3,10 +3,10 @@ name: CI
 on:
   push:
     branches:
-      - main
+      - seminar_24_02_2026
   pull_request:
     branches:
-      - main
+      - seminar_24_02_2026
 
 jobs:
   checks:
