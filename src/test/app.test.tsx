@@ -13,7 +13,7 @@ describe('App component', () => {
 
     const scope = within(section as HTMLElement)
     const balanceBeforeEl = scope.getByText(/Текущий баланс:/i)
-    const balanceBefore = Number((balanceBeforeEl.textContent).match(/\d+/)?.[0])
+    const balanceBefore = Number(balanceBeforeEl.textContent.match(/\d+/)?.[0])
 
     const amountInput = scope.getByPlaceholderText('Сумма')
     await user.clear(amountInput)
